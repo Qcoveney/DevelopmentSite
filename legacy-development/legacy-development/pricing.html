@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pricing | Legacy Development</title>
+<meta name="description" content="Monthly marketing packages, website prices and a calculator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:wght@600&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="logo" href="index.html"><svg width="34" height="36" viewBox="0 0 34 36" aria-hidden="true"><path d="M1 1h32l-6 34H7z" fill="#1c4f8f"/><path d="M12 9h5v13h7l-1 5H12z" fill="#fff"/></svg>Legacy Development</a><button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main"><a href="social.html">Social media</a><a href="websites.html">Websites</a><a href="outreach.html">Omaha outreach</a><a href="pricing.html" aria-current=page>Pricing</a><a href="about.html">About</a><a class="btn" href="contact.html">Get a quote</a></nav></header>
+<main id="main">
+<section class="band blue">
+<h1>Pricing</h1><p class="lead">Three monthly packages cover most businesses. You can also choose single services below and see the total.</p>
+<ul class="plans">
+<li class="">
+<h2>Foundation</h2><p class="tag" style="color:var(--blue)">For getting the basics right</p><p class="price">$695 <small>a month</small></p><p class="save">$100 less than buying separately</p>
+<ul class="dots">
+<li>Starter social media: 2 platforms, 8 posts</li>
+<li>Basic website care with 1 hour of edits</li>
+<li>Local listings and reviews</li>
+<li>Monthly report</li></ul><a class="btn " data-plan="Foundation" href="contact.html">Ask about Foundation</a></li>
+<li class="pick">
+<h2>Growth</h2><p class="tag" style="color:var(--sky)">Our suggested starting point</p><p class="price">$1,395 <small>a month</small></p><p class="save">$200 less than buying separately</p>
+<ul class="dots">
+<li>Standard social media: 3 platforms, 16 posts</li>
+<li>Comment and message replies</li>
+<li>Plus website care with 3 hours of edits</li>
+<li>Local listings and reviews</li>
+<li>Two email newsletters a month</li>
+<li>Monthly report and call</li></ul><a class="btn light" data-plan="Growth" href="contact.html">Ask about Growth</a></li>
+<li class="">
+<h2>Partner</h2><p class="tag" style="color:var(--blue)">For a full outside marketing team</p><p class="price">$2,095 <small>a month</small></p><p class="save">$350 less than buying separately</p>
+<ul class="dots">
+<li>Full social media: 4 platforms, 24 posts</li>
+<li>Monthly on-site photo and video day</li>
+<li>Plus website care with 3 hours of edits</li>
+<li>Local listings, reviews and newsletters</li>
+<li>One event supported each quarter</li>
+<li>Monthly report and planning meeting</li></ul><a class="btn " data-plan="Partner" href="contact.html">Ask about Partner</a></li></ul><p class="note">Website builds are priced separately, as a one-time project.</p></section>
+<section class="band ">
+<h2>Build your own estimate</h2><p>Pick what you need. The total updates as you go.</p><form class="est" id="est"><div>
+<fieldset><legend>Social media</legend><label class="opt"><input type="radio" name="s" id="s-none"  ><span>None</span><b></b></label><label class="opt"><input type="radio" name="s" id="s-starter" data-name="Starter social media, $450 a month" data-mo="450" data-once="0" checked><span>Starter<small>2 platforms, 8 posts</small></span><b>$450 a month</b></label><label class="opt"><input type="radio" name="s" id="s-standard" data-name="Standard social media, $850 a month" data-mo="850" data-once="0" ><span>Standard<small>3 platforms, 16 posts, replies</small></span><b>$850 a month</b></label><label class="opt"><input type="radio" name="s" id="s-full" data-name="Full social media, $1,500 a month" data-mo="1500" data-once="0" ><span>Full<small>4 platforms, 24 posts, monthly shoot day</small></span><b>$1,500 a month</b></label></fieldset>
+<fieldset><legend>New website</legend><label class="opt"><input type="radio" name="w" id="w-none"  ><span>None</span><b></b></label><label class="opt"><input type="radio" name="w" id="w-starter" data-name="Starter site, $1,800 one time" data-mo="0" data-once="1800" checked><span>Starter site<small>Up to 5 pages</small></span><b>$1,800 one time</b></label><label class="opt"><input type="radio" name="w" id="w-business" data-name="Business site, $3,900 one time" data-mo="0" data-once="3900" ><span>Business site<small>Up to 12 pages with copywriting</small></span><b>$3,900 one time</b></label><label class="opt"><input type="radio" name="w" id="w-store" data-name="Online store, from $6,500 one time" data-mo="0" data-once="6500" ><span>Online store<small>Final price depends on products</small></span><b>from $6,500 one time</b></label></fieldset>
+<fieldset><legend>Website care</legend><label class="opt"><input type="radio" name="c" id="c-none"  ><span>None</span><b></b></label><label class="opt"><input type="radio" name="c" id="c-basic" data-name="Basic website care, $95 a month" data-mo="95" data-once="0" checked><span>Basic care<small>Hosting, backups, updates, 1 hour of edits</small></span><b>$95 a month</b></label><label class="opt"><input type="radio" name="c" id="c-plus" data-name="Plus website care, $195 a month" data-mo="195" data-once="0" ><span>Plus care<small>Basic, 3 hours of edits, quarterly review</small></span><b>$195 a month</b></label></fieldset>
+<fieldset><legend>Omaha outreach</legend><label class="opt"><input type="checkbox" name="o1" id="o-list" data-name="Local listings and reviews, $250 a month" data-mo="250" data-once="0" ><span>Local listings and reviews</span><b>$250 a month</b></label><label class="opt"><input type="checkbox" name="o2" id="o-news" data-name="Email newsletter, $300 a month" data-mo="300" data-once="0" ><span>Email newsletter<small>Two a month</small></span><b>$300 a month</b></label><label class="opt"><input type="checkbox" name="o3" id="o-mail" data-name="Direct mail campaign, $900 one time" data-mo="0" data-once="900" ><span>Direct mail campaign<small>Printing and postage extra</small></span><b>$900 one time</b></label><label class="opt"><input type="checkbox" name="o4" id="o-event" data-name="Event support, $600 one time" data-mo="0" data-once="600" ><span>Event support</span><b>$600 one time</b></label></fieldset></div><div class="sum" aria-live="polite"><dl><div><dt>Each month</dt><dd id="mo">$545</dd></div><div><dt>One time</dt><dd id="once">$1,800</dd></div></dl><p class="hint" id="hint" hidden></p><a class="btn light" id="send-est" href="contact.html">Ask for this quote</a></div></form></section>
+<section class="band gray">
+<h2>Billing questions</h2>
+<details><summary>Is there a contract?</summary><p>Packages run month to month after the first three months. That first stretch gives the work time to show results. After it, 30 days of notice ends the plan.</p></details>
+<details><summary>How do website payments work?</summary><p>Half to start and half at launch. Care plans begin the month your site goes live.</p></details>
+<details><summary>What costs extra?</summary><p>Ad budgets, printing, postage, stock photos, domain names and paid software. We ask before spending any of it.</p></details>
+<details><summary>Can I change plans?</summary><p>Yes. Move up or down at the start of any month once your first three months are done.</p></details></section>
+<section class="band blue"><div class="cta"><div>
+<h2>Not sure which plan fits?</h2><p>Tell us your goal and budget and we will suggest one.</p></div><div class="acts"><a class="btn light" href="contact.html">Get a free quote</a></div></div></section>
+</main>
+<footer><div class="cols"><div><a class="logo" href="index.html"><svg width="34" height="36" viewBox="0 0 34 36" aria-hidden="true"><path d="M1 1h32l-6 34H7z" fill="#5d93cc"/><path d="M12 9h5v13h7l-1 5H12z" fill="#fff"/></svg>Legacy Development</a><p>Social media, websites and local marketing<br>for the Omaha area.</p></div><nav aria-label="Footer"><a href="social.html">Social media</a><a href="websites.html">Websites</a><a href="outreach.html">Omaha outreach</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><p><a href="tel:+14025550142">(402) 555-0142</a><br><a href="mailto:hello@legacydevelopment.example">hello@legacydevelopment.example</a><br>Omaha, Nebraska</p></div><p class="note">© 2026 Legacy Development</p></footer>
+<script src="js/site.js"></script>
+</body>
+</html>
